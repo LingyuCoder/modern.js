@@ -50,7 +50,7 @@ export function allowlistDelta(a, b) {
 }
 export function controlPath(path, onlyRemoval) {
   return (
-    /^\.github\/workflows\/|^\.github\/renovate\.json5$|^\.release\/|^packages\/.*\/compiled\/|^(?:pnpm-workspace\.yaml|nx\.json|(?:rstack|rstest)\.config\.[^/]+|tsconfig[^/]*\.json|\.npmrc|\.changeset\/config\.json|biome\.json|\.prettierrc|\.prettierignore)$/.test(
+    /^\.github\/workflows\/|^\.github\/renovate\.json5$|^\.release\/|^packages\/.*\/compiled\/|^(?:pnpm-workspace\.yaml|turbo\.json|(?:rstack|rstest)\.config\.[^/]+|tsconfig[^/]*\.json|\.npmrc|\.changeset\/config\.json|biome\.json|\.prettierrc|\.prettierignore)$/.test(
       path,
     ) ||
     (path.startsWith('scripts/') &&
